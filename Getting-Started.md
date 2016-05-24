@@ -52,6 +52,7 @@ main() {
 }
 ```
 
+ps: see [JsonObject class](https://github.com/walletek/serializer/wiki/Json#jsonobject-class)
 
 
 
