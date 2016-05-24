@@ -27,6 +27,8 @@ main() {
     Serializer serializer = new Serializer.Json();
     Model model = new Model();
     print(serializer.encode(model));
+    
+    model = serializer.decode('{"foo":"bar"}', Model);
 }
 ```
 
