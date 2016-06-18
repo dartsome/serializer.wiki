@@ -5,7 +5,12 @@ Easy way to use serializer.
 
 ### Add serializer to you pubspec
 ```dart
-serializer: "^0.2.1"
+dependencies:
+   serializer: "^0.2.1"
+
+transformers:
+- reflectable:
+     entry_points: web/main.dart
 ```
 ### Get it
 ```dart
