@@ -6,7 +6,8 @@ Easy way to use serializer.
 ### Add serializer to you pubspec
 ```dart
 dependencies:
-   serializer: "^0.2.1"
+   reflectable: "^0.5.0"
+   serializer: "^0.3.1"
 
 transformers:
 - reflectable:
