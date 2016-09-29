@@ -17,6 +17,38 @@ Map<String, Map> map = {"map": new Model().toMap()};
 Map<String, Model> decodedMap = serializer.fromMap(map, Map, [String, Model]);
 ```
 
+## Circular dependency
+
+
+### Define your class with `@referenceable` and with a reference field define with `@reference`
+```dart
+@referenceable
+@serializable
+class Employee {
+    @reference
+    int id;
+    String name;
+    Address address;
+}
+
+@referenceable
+@serializable
+class Address {
+    @reference
+    int id;
+    String location;
+    Employee owner;
+}
+```
+
+### Encode
+
+```
+encode Employee => {"id":42,"name":"Bob Smith","address":{"id":1338}}
+```
+
+
+
 ## Third party object
 You can add rules to convert an object coming from an other library.
 
